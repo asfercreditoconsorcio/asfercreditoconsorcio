@@ -457,7 +457,7 @@ export default function Institucional() {
         <section id="solucoes" className="py-24 bg-[#eae7e5] border-t border-[#141515]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center">
-              <p className="text-[#eeac09] font-bold mb-2 uppercase tracking-widest text-sm">Soluções Toc</p>
+              <p className="text-[#eeac09] font-bold mb-2 uppercase tracking-widest text-sm">Soluções Asfer</p>
               <h2 className="text-4xl md:text-5xl font-extrabold text-[#141515]">
                 Nossos <span className="text-[#eeac09]">serviços</span>
               </h2>
@@ -642,7 +642,7 @@ export default function Institucional() {
                   name: "Maria Aparecida",
                   role: "Aposentada",
                   image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=150&q=80",
-                  text: "Fui super bem atendida! Fiz minha antecipação do saque aniversário e o dinheiro caiu na minha conta no mesmo dia. Muito obrigada equipe Toc!"
+                  text: "Fui super bem atendida! Fiz minha antecipação do saque aniversário e o dinheiro caiu na minha conta no mesmo dia. Muito obrigada equipe Asfer!"
                 },
                 {
                   name: "João Guilherme",

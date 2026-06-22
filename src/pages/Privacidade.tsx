@@ -70,7 +70,7 @@ export default function Privacidade() {
         <Secao titulo="2. Quais dados coletamos">
           <ul className="list-disc pl-5 space-y-2">
             <li><strong>Que você nos envia:</strong> nome, número de WhatsApp e CPF.</li>
-            <li><strong>Da conversa:</strong> as mensagens trocadas com a Toc no WhatsApp.</li>
+            <li><strong>Da conversa:</strong> as mensagens trocadas com a Asfer no WhatsApp.</li>
             <li><strong>Da consulta autorizada:</strong> dados de vínculo empregatício e margem consignável
               disponível, obtidos junto às bases oficiais <em>somente após a sua autorização</em>
               (ex.: empregador, data de admissão, margem e ofertas disponíveis).</li>
@@ -79,7 +79,7 @@ export default function Privacidade() {
 
         <Secao titulo="3. Como coletamos">
           <p>
-            Você inicia a conversa com a Toc pelo WhatsApp (por anúncio ou contato direto). Antes de qualquer
+            Você inicia a conversa com a Asfer pelo WhatsApp (por anúncio ou contato direto). Antes de qualquer
             consulta, mostramos um aviso de autorização. A consulta da sua margem só acontece depois que você
             <strong> autoriza expressamente</strong> e nos envia o seu CPF.
           </p>

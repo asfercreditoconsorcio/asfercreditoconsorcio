@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.tocfinanceira.com.br/sitemap.xml
+Sitemap: https://www.asfercredito.com.br/sitemap.xml
